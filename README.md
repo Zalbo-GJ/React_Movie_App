@@ -1,32 +1,42 @@
-<div align="center">
+<a href="https://react-movie-app-phi-eight.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
+  <img src="docs/hero-light.svg" alt="React Movie App: Browse trending movies and TV shows, search anything, and open a details page for each title." width="100%">
+</picture></a>
 
-# React Movie App
+<p align="center">
+  <a href="https://react-movie-app-phi-eight.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-e5484d?style=for-the-badge" alt="Open live demo"></a>
+  <a href="#-quick-start"><img src="https://img.shields.io/badge/Quick_start-30363d?style=for-the-badge" alt="Quick start"></a>
+  <br>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/TMDB_API-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white" alt="TMDB API">
+</p>
 
-**Browse trending movies and TV shows, search anything, and open a details page for each title.**
+<table>
+  <tr>
+    <td width="50%" valign="top">🎠&nbsp; Hero carousel of today's trending movies and shows</td>
+    <td width="50%" valign="top">✨&nbsp; Rows for popular movies, upcoming releases and popular TV</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">🔎&nbsp; Search across movies, TV and people in one box</td>
+    <td width="50%" valign="top">📄&nbsp; Details pages for movies and TV shows</td>
+  </tr>
+</table>
 
-<a href="https://react-movie-app-phi-eight.vercel.app"><img src="https://img.shields.io/badge/Live_demo-react--movie--app--phi--eight.vercel.app-000?style=for-the-badge&logo=vercel" alt="Live demo"></a>
+<details>
+<summary><b>🧭 How it works</b></summary>
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/TMDB_API-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white" alt="TMDB API">
+```mermaid
+flowchart LR
+  U([Visitor]) --> R[React app<br/>React Router]
+  R -->|trending, popular, search| T[(TMDB REST API)]
+  R --> D[Details pages]
+```
 
-</div>
+</details>
 
-<br>
+<a id="-quick-start"></a>
 
-<p align="center"><a href="https://react-movie-app-phi-eight.vercel.app"><img src="docs/screenshot.jpg" alt="Home page with a featured movie carousel" width="900"></a></p>
-
-## About
-
-A movie and TV discovery site built with React and The Movie Database (TMDB) API. The home page opens with a full-width carousel of trending titles, followed by rows of popular and upcoming movies and popular TV shows.
-
-## Features
-
-- Hero carousel of today's trending movies and shows
-- Rows for popular movies, upcoming releases and popular TV
-- Search across movies, TV and people in one box
-- Details pages for movies and TV shows
-- Responsive layout with swipeable carousels (Splide and Swiper)
-
-## Run it locally
+<details>
+<summary><b>🚀 Quick start</b></summary>
 
 You need a free API key from [themoviedb.org](https://www.themoviedb.org/settings/api).
 
@@ -46,7 +56,10 @@ REACT_APP_API_KEY=your_tmdb_api_key
 npm start
 ```
 
-## Tech stack
+</details>
+
+<details>
+<summary><b>🧰 Tech stack</b></summary>
 
 | Layer | Tools |
 | --- | --- |
@@ -55,6 +68,6 @@ npm start
 | Data | TMDB REST API |
 | Hosting | Vercel |
 
----
+</details>
 
-<sub>Built by <a href="https://github.com/Zalbo-GJ">Zalbo</a>.</sub>
+<p align="right"><sub>Made by <a href="https://github.com/Zalbo-GJ">Zalbo</a> · more projects on my profile</sub></p>
