@@ -1,76 +1,60 @@
-<<<<<<< HEAD
+<div align="center">
 
-# Getting Started with Create React App
+# React Movie App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Browse trending movies and TV shows, search anything, and open a details page for each title.**
 
-## Available Scripts
+<a href="https://react-movie-app-phi-eight.vercel.app"><img src="https://img.shields.io/badge/Live_demo-react--movie--app--phi--eight.vercel.app-000?style=for-the-badge&logo=vercel" alt="Live demo"></a>
 
-In the project directory, you can run:
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/TMDB_API-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white" alt="TMDB API">
 
-### `npm start`
+</div>
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+<br>
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+<p align="center"><a href="https://react-movie-app-phi-eight.vercel.app"><img src="docs/screenshot.jpg" alt="Home page with a featured movie carousel" width="900"></a></p>
 
-### `npm test`
+## About
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+A movie and TV discovery site built with React and The Movie Database (TMDB) API. The home page opens with a full-width carousel of trending titles, followed by rows of popular and upcoming movies and popular TV shows.
 
-### `npm run build`
+## Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Hero carousel of today's trending movies and shows
+- Rows for popular movies, upcoming releases and popular TV
+- Search across movies, TV and people in one box
+- Details pages for movies and TV shows
+- Responsive layout with swipeable carousels (Splide and Swiper)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Run it locally
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+You need a free API key from [themoviedb.org](https://www.themoviedb.org/settings/api).
 
-### `npm run eject`
+```bash
+git clone https://github.com/Zalbo-GJ/React_Movie_App.git
+cd React_Movie_App
+npm install
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Create a `.env` file in the project root:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+REACT_APP_API_KEY=your_tmdb_api_key
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Tech stack
 
-## Learn More
+| Layer | Tools |
+| --- | --- |
+| UI | React 18, React Router, Font Awesome, React Icons |
+| Carousels | Splide, Swiper |
+| Data | TMDB REST API |
+| Hosting | Vercel |
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-# This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-
-# React_Movie_App
-
-> > > > > > > a80098461394a0c78efbc7a4fd82c3f239848cf7
+<sub>Built by <a href="https://github.com/Zalbo-GJ">Zalbo</a>.</sub>
