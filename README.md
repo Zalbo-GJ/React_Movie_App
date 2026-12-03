@@ -1,7 +1,7 @@
-<a href="https://react-movie-app-phi-eight.vercel.app"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
   <img src="docs/hero-light.svg" alt="React Movie App: Browse trending movies and TV shows, search anything, and open a details page for each title." width="100%">
-</picture></a>
+</picture>
 
 <p align="center">
   <a href="https://react-movie-app-phi-eight.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-e5484d?style=for-the-badge" alt="Open live demo"></a>
@@ -18,6 +18,19 @@
   <tr>
     <td width="50%" valign="top">🔎&nbsp; Search across movies, TV and people in one box</td>
     <td width="50%" valign="top">📄&nbsp; Details pages for movies and TV shows</td>
+  </tr>
+</table>
+
+<h3 align="center">📸 Screens</h3>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/01-home.jpg"><img src="docs/screens/01-home.jpg" alt="Home: Today's trending titles in a hero carousel"></a><br><b>Home</b><br><sub>Today's trending titles in a hero carousel</sub></td>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/02-browse.jpg"><img src="docs/screens/02-browse.jpg" alt="Browse: Popular and upcoming rows"></a><br><b>Browse</b><br><sub>Popular and upcoming rows</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/03-tv-shows.jpg"><img src="docs/screens/03-tv-shows.jpg" alt="TV shows: Swipeable TV carousels"></a><br><b>TV shows</b><br><sub>Swipeable TV carousels</sub></td>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/04-movies.jpg"><img src="docs/screens/04-movies.jpg" alt="Movies: Movies with ratings and years"></a><br><b>Movies</b><br><sub>Movies with ratings and years</sub></td>
   </tr>
 </table>
 
