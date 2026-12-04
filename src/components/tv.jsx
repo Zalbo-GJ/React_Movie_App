@@ -6,7 +6,8 @@ import { BiArrowBack } from 'react-icons/bi';
 
 
 function TvSeries() { 
-    const img_api = 'https://image.tmdb.org/t/p/original';
+    const img_api = 'https://image.tmdb.org/t/p/w500';
+const backdrop_api = 'https://image.tmdb.org/t/p/w1280';
     
     const [tv, set_tv] = useState([]);
     const [page, set_page] = useState(1);
@@ -101,7 +102,7 @@ function Tv(){
 
     }
  
-    const backimg = img_api+detail.backdrop_path;
+    const backimg = backdrop_api + detail.backdrop_path;
     
     return (
 

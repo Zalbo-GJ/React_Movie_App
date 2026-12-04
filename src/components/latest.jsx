@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from 'swiper/react';
-import SwiperCore, { Autoplay ,Navigation, Pagination, Scrollbar, A11y } from 'swiper';
+import { Autoplay, Navigation, Pagination, Scrollbar, A11y } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
@@ -10,12 +10,12 @@ import { AiFillStar } from 'react-icons/ai';
 
 
 
- const img_api = 'https://image.tmdb.org/t/p/original'
+ const img_api = 'https://image.tmdb.org/t/p/w500'
+const backdrop_api = 'https://image.tmdb.org/t/p/w1280'
 
 
 function Pop() {
 
-    SwiperCore.use([Autoplay]);
     
    
 
@@ -30,7 +30,6 @@ function Pop() {
        
         const data = await api.json();
         setMovies(data.results)
-        console.log(data);
     };
     
     return ( 
@@ -44,8 +43,6 @@ function Pop() {
             // navigation={true}
             pagination={{ clickable: true , type: "bullets"}}
             // scrollbar={{ draggable: true }}
-            onSwiper={(swiper) => console.log(swiper)}
-            onSlideChange={() => console.log('slide change')}
 
       
       
@@ -69,7 +66,7 @@ function Pop() {
 const  Backd = props => {
     // let history = useHistory();
     const results = props.results;
-    const backimg = img_api+results.backdrop_path;
+    const backimg = backdrop_api + results.backdrop_path;
     
     return ( 
                                 

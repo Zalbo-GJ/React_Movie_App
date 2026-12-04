@@ -1,0 +1,9 @@
+{
+  "redirects": [{ "source": "/", "destination": "/React_Movie_App/", "permanent": false }],
+  "rewrites": [
+    { "source": "/React_Movie_App/static/:path*", "destination": "/static/:path*" },
+    { "source": "/React_Movie_App/:file(play\\.png|logo192\\.png|logo512\\.png|favicon\\.ico|manifest\\.json|robots\\.txt|asset-manifest\\.json)", "destination": "/:file" },
+    { "source": "/React_Movie_App/:path*", "destination": "/index.html" },
+    { "source": "/React_Movie_App", "destination": "/index.html" }
+  ]
+}

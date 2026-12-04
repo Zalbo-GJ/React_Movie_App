@@ -4,7 +4,8 @@ import { AiFillStar } from "react-icons/ai";
 import { BiArrowBack } from "react-icons/bi";
 
 function Search(done) {
-  const img_api = "https://image.tmdb.org/t/p/original";
+  const img_api = "https://image.tmdb.org/t/p/w500";
+const backdrop_api = "https://image.tmdb.org/t/p/w1280";
   const [result, setResult] = useState([]);
   const [type, setType] = useState("tv");
   const [movieId, setMovieId] = useState();
@@ -73,7 +74,7 @@ function Search(done) {
       console.log(cat.cast);
     };
 
-    const backimg = img_api + detail.backdrop_path;
+    const backimg = backdrop_api + detail.backdrop_path;
 
     return (
       <div>

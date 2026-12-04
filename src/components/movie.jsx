@@ -5,7 +5,8 @@ import { BiArrowBack } from 'react-icons/bi';
 import { FcNext, FcPrevious } from 'react-icons/fc';
 import Nav from './nav';
 
-const img_api = 'https://image.tmdb.org/t/p/original';
+const img_api = 'https://image.tmdb.org/t/p/w500';
+const backdrop_api = 'https://image.tmdb.org/t/p/w1280';
 function Movies() { 
     
     
@@ -101,7 +102,7 @@ function Movies() {
 
     }
  
-    const backimg = img_api+detail.backdrop_path;
+    const backimg = backdrop_api + detail.backdrop_path;
     
     return (
 
